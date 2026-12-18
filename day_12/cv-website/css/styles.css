@@ -1,0 +1,64 @@
+body {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+      font-size: 1rem;
+    background-color: rgb(86, 86, 99);
+}
+
+h1{
+    color: #ffff;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+}
+
+h2{
+    color: #0b2a6b;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ffff;
+    font-weight: bold;
+    
+}
+
+figcaption{
+    text-align: right;
+    letter-spacing: 1rem;
+
+}
+
+.card{
+    background-color: white;
+}
+
+#main-title{
+    text-transform: uppercase;
+    color: white;
+}
+
+main,aside{
+    color: white;
+}
+
+.aside{
+    background-image: url('../images/cole.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.aside h3{
+    color: white;
+}
+
+footer, .footer{
+    color: rgb(255, 255, 255);
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}

@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+#first{
+    grid-column: span 2;
+}
+
+.container{
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr 250px;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "header  header" "main  aside" "footer  footer";
+}
+
+header{
+    grid-area: header;
+    background-color: darkblue;
+    color: white;
+}
+
+main{
+    grid-area: main;
+    background-color: blue;
+}
+
+aside{
+    grid-area: aside;
+    background-color: lightgrey;
+}
+
+footer{
+    grid-area: footer;
+    color: white;
+    background-color: black;
+}

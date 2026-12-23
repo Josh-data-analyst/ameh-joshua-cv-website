@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+}
+
+/*for mobile*/
+
+    nav ul{
+        flex-direction: column;
+    }
+
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+
+/*for tablet*/
+@media(min-width: 768px){
+    nav ul{
+        flex-direction: row;
+    }
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*for desktop (small and large screens)*/
+
+@media(min-width: 1024px){
+    .gallery{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+
+
+body {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.6;
+      font-size: 1rem;
+    background-color: rgb(0, 0, 34);
+}
+
+h1{
+    color: #ffff;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+}
+
+h2{
+    color: #0b2a6b;
+    font-family: "Archivo Black", sans-serif;
+    text-transform: capitalize;
+}
+
+nav{
+    position: sticky;
+    z-index: 100;
+    top: 0;
+    background-color: #0b2a6b;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #ffff;
+    font-weight: bold;
+    
+}
+
+.back_to_top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0b2a6b;
+    border-radius: 32px;
+}
+
+.back_to_top a{
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
+
+
+figcaption{
+    text-align: right;
+    letter-spacing: 1rem;
+
+}
+
+.card{
+    background-color: white;
+}
+
+#main-title{
+    text-transform: uppercase;
+    color: white;
+    width: 320px;
+    padding: 24px;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: lightslategray;
+    margin: 40px auto;
+}
+
+figure img{
+     max-width: 100%;
+     height: auto;
+    display: block;
+}
+
+main,aside{
+    color: white;
+}
+
+.aside{
+    background-image: url('../images/cole.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.aside h3{
+    color: white;
+}
+
+footer, .footer{
+    color: rgb(255, 255, 255);
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery h1{
+    color: white;
+    text-align: center;
+}
+
+.gallery img{
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+#first{
+    grid-column: span 2;
+}

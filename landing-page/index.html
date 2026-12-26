@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+        <link rel="icon" href="./images/4.jpg" type="image/jpg">
+       <title>SneakerCade</title>
+    </head>
+    <body>
+        <header>
+            <figure class="logo">
+                    <img src="./images/4.jpg" alt="sneakercade_logo">
+                    <figcaption>SneakerCade</figcaption>
+                </figure>
+            <nav>
+                <ul>
+                    <li><a href="#home">home</a></li>
+                    <li><a href="#services">services</a></li>
+                    <li><a href="#gallery">gallery</a></li>
+                    <li><a href="#contacts">contacts</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="main" id="home">
+            <h1>You want sneakers?</h1>
+            <p>We got you covered!</p>
+            <div class="homepic">
+                <img src="./images/hero1.png" alt="main section picture">
+            </div>
+        </main>
+        <section class="section_1" id="services">
+            <div class="card">
+                <div class="card1">
+                    <h2>We sell <br> original sneakers at affordable prices</h2>
+                </div>
+                <div class="card2">
+                    <h2>We also trade new <br> sneakers for old ones with high resale value</h2>
+                </div>
+            </div>
+        </section>
+        <section class="section_2" id="gallery">
+            <h3>Sample of What We Sell</h3>
+           <div class="gallery_pics">
+             <img src="./images/1.jpg" alt="">
+            <img src="./images/2.jpg" alt="">
+            <img src="./images/6.jpg" alt="">
+            <img src="./images/hero.jpg" alt="">
+           </div>
+        </section>
+        <aside class="contact_form" id="contacts">
+            <h4>Reach out to us</h4>
+            <form action="#" method="post">
+                <fieldset>
+                    <label for="name">Full Name</label> <br>
+                    <input type="text" name="name" id="name" placeholder="e.g; Peter Obi" autocomplete="name" required>
+                    <br>
+                    <label for="email">Email</label> <br>
+                    <input type="email" name="email" id="email" placeholder="e.g; abcxyz@gmail.com" required>
+                    <br>
+                    <label for="phone">Phone No.</label> <br>
+                    <input type="tel" name="phone" id="phone" maxlength="11 characters" pattern="08012345678" required>
+                    <br><br>
+                    <label for="gender">Choose your gender</label>
+                    <select name="gender" id="gender" required>
+                        <option value="Gender">Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                    <br><br>
+                    <label for="size">Pick your size</label> <br>
+                    <input type="radio" name="size" id="size" required> 30 - 40
+                    <input type="radio" name="size" id="size" required> 40 - 45
+                    <input type="radio" name="size" id="size" required> 45+
+                    <br><br>
+                    <label for="message">You can drop any other details here</label> <br>
+                    <textarea name="message" id="message" placeholder="Drop more details here..."></textarea>
+                    <br>
+                    <button type="submit">submit</button>
+                </fieldset>
+            </form>
+        </aside>
+        <footer>
+            <ul>
+                <li>All Rights Reserved</li>
+                <li>@2026 Ameh Joshua SneakerCade</li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </footer>
+    </body>
+</html>

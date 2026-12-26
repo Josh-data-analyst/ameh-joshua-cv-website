@@ -1,0 +1,395 @@
+*{
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: rgb(224, 5, 5);
+    --accent_1: rgb(24, 0, 0);
+    --accent_2: #fff;
+    --other:rgb(223, 223, 223);
+    --text_1: #ffff;
+    --text_2: rgb(223, 223, 223);
+    --text_3: rgb(146, 0, 0);
+    --font_1: 'Audiowide', sans-serif;
+    --font_2: 'DM sans', sans-serif;
+} 
+
+body{
+    margin: 0;
+    padding: 0;
+    line-height: 1.5; 
+    background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(24, 0, 0, 1), var(--accent_1) 40%), url("../images/6.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: var(--font_2);
+}
+
+header{
+    line-height: 1.0;
+    font-family: var(--font_1);
+    overflow-y: hidden;
+}
+
+.logo{
+    display: flex;
+    margin-left: 40px;
+    justify-content: center;
+}
+
+.logo img{
+    width: 40px;
+    border-radius: 32px;
+}
+
+.logo figcaption{
+    color: var(--accent_2);
+    font-size: 1.5rem;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    font-size: 0.8rem;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: space-evenly;
+    margin-right: 40px;
+    text-align: center;
+}
+
+nav ul li a{
+    font-family: var(--font_2);
+    font-size: 0.6rem;
+    text-decoration: none;
+    color: var(--accent_2);
+}
+
+nav ul li a:hover{
+    color: var(--accent_1);
+    transition: 0.3s ease-in-out;
+}
+
+nav ul li a:active{
+    color: var(--primary);
+        transition: 0.3s ease-in-out;
+}
+
+.main{
+    max-width: 100%;
+    height: 60vh;
+}
+
+.main h1{
+    text-align: center;
+    color: var(--text_1);
+    padding-top: 64px;
+    font-size: 0.45rem;
+}
+
+.main p{
+    color: var(--primary);
+    font-family: var(--font_1);
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: -10px;
+}
+
+.homepic{
+    margin-top: -50px;
+    margin-left: 18px;
+}
+
+.homepic img{
+    width: 350px;
+}
+
+.section_1{
+    overflow-y: hidden;
+    background-color: var(--accent_1);
+    height: auto;
+}
+
+.section_1 .card{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card1, .card2{
+    width: 70%;
+    font-size: 0.6rem;
+    padding: 64px;
+    margin: 20px auto;
+    background: rgb(50, 1, 1);
+    text-align: center;
+    color: var(--text_1);
+    border: none;
+    border-radius: 16px;
+}
+
+.card1:hover{
+    box-shadow: 0 1px 2px 2px;
+    transition: 0.3s ease-in-out;
+}
+
+.card2:hover{
+     box-shadow: 0 1px 2px 2px;
+    transition: 0.3s ease-in-out;
+}
+
+.section_2{
+    background-color: var(--other);
+    color: var(--text_3);
+    height: 200vh;
+}
+
+.section_2 h3{
+    text-align: center;
+    padding: 42px;
+}
+
+.gallery_pics{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery_pics img{
+    box-shadow: 0 1px 5px 1px rgb(189, 187, 187);
+    margin-left: 36px;
+    object-fit: cover;
+    width: 80%;
+    height: 200px;
+    border-radius: 12px;
+}
+
+.gallery_pics img:hover{
+    transform: scaleY(1.05);
+    transition: 0.3s ease-in-out;
+}
+
+.contact_form{
+    font-size: 0.8rem;
+    height: 100vh;
+    color: var(--text_3);
+    justify-items: center;
+    justify-content: center;
+}
+
+.contact_form h4{
+    text-align: center;
+    color: var(--text_1);
+}
+
+.contact_form fieldset{
+    border: none;
+    width: 320px;
+    height: 450px;
+    border-radius: 16px;
+    padding: 32px;
+    background-color: var(--other);
+}
+
+.contact_form #name, #email, #phone{
+    width: 300px;
+    height: 40px;
+    border: none;
+    outline: white;
+    background-color: var(--other);
+    border-bottom: 1px solid var(--accent_2);
+}
+
+.contact_form select{
+    background-color: var(--accent_1);
+    color: var(--text_1);
+    padding: 8px;
+    border-radius: 32px;
+    border: none;
+}
+
+.contact_form button{
+    background-color: var(--accent_1);
+    color: var(--text_1);
+    padding: 8px;
+    border-radius: 32px;
+    border: none;
+    text-align: center;
+    width: 300px;
+}
+
+.contact_form button:hover{
+    background-color: var(--primary);
+    transform: scale(1.1);
+    transition: 0.3s ease-in-out;
+}
+
+footer{
+    height: 30vh;
+    background-color: #000;
+    font-size: 0.8rem;
+    padding: 32px;
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    color: var(--primary);
+    justify-content: space-between;
+}
+
+footer ul li a{
+    text-decoration: none;
+        color: var(--primary);
+}
+
+@media(min-width: 768px){
+.logo{
+    display: flex;
+    margin-right: 520px;
+}
+
+.logo img{
+    width: 40px;
+    border-radius: 32px;
+}
+
+.logo figcaption{
+    color: var(--accent_2);
+    font-size: 1.5rem;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin-left: 350px;
+    margin-top: -40px;
+}
+
+nav ul li a{
+    font-family: var(--font_2);
+    font-size: 0.8rem;
+    text-decoration: none;
+    color: var(--accent_2);
+}
+
+.main{
+    overflow-x: hidden;
+}
+
+.main h1{
+    color: var(--text_1);
+    padding-top: 64px;
+    text-align: left;
+    margin-left: 80px;
+    font-size: 0.8rem;
+}
+
+.main p{
+    color: var(--primary);
+    font-family: var(--font_1);
+    text-align: left;
+    font-size: 1.5rem;
+    margin-top: -10px;
+    margin-left: 80px;
+}
+    .homepic{
+    margin-top: -150px;
+    margin-left: 280px;
+}
+
+.homepic img{
+    width: 500px;
+}
+
+.section_2{
+    height: 120vh;
+}
+}
+
+@media(min-width: 1024px){
+.logo{
+    display: flex;
+    margin-right: 800px;
+}
+
+.logo img{
+    width: 40px;
+    border-radius: 32px;
+}
+
+.logo figcaption{
+    color: var(--accent_2);
+    font-size: 1.5rem;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin-left: 450px;
+    margin-top: -40px;
+}
+
+nav ul li a{
+    font-family: var(--font_2);
+    font-size: 1rem;
+    text-decoration: none;
+    color: var(--accent_2);
+}
+
+.main{
+    overflow-x: hidden;
+    height: 80vh;
+}
+
+.main h1{
+    color: var(--text_1);
+    padding-top: 64px;
+    text-align: left;
+    margin-top: 140px;
+    margin-left: 80px;
+    font-size: 1rem;
+}
+
+.main p{
+    color: var(--primary);
+    font-family: var(--font_1);
+    text-align: left;
+    font-size: 2rem;
+    margin-top: -20px;
+    margin-left: 80px;
+}
+    .homepic{
+    margin-top: -250px;
+    margin-left: 380px;
+}
+
+.homepic img{
+    width: 650px;
+}
+
+.section_2{
+    height: 70vh;
+}
+}
+
+.contact_form{
+    height: 100vh;
+}
